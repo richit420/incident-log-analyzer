@@ -1,0 +1,463 @@
+2026-12-02T10:13:36Z INFO maintenance deploy started inventory reconciliation
+2026-12-02T10:13:53Z WARN postgres lock wait on relation inventory; sessions blocked by backend=7319 application=inventory-reconcile state=idle in transaction
+2026-12-02T10:13:57Z WARN replica replay delay detected duration=2000ms
+2026-12-02T10:14:00Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-0 elapsed=3000ms
+2026-12-02T10:14:00Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-0
+2026-12-02T10:14:00Z INFO GET /catalog/health HTTP 200 elapsed=8ms
+2026-12-02T10:14:01Z WARN postgres lock wait on relation inventory; sessions blocked by backend=7319 application=inventory-reconcile state=idle in transaction wait_ms=3000
+2026-12-02T10:14:00Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-0 elapsed=3000ms
+2026-12-02T10:14:02Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-1 elapsed=3001ms
+2026-12-02T10:14:02Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-1
+2026-12-02T10:14:02Z INFO GET /catalog/health HTTP 200 elapsed=9ms
+2026-12-02T10:14:04Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-2 elapsed=3002ms
+2026-12-02T10:14:04Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-2
+2026-12-02T10:14:04Z INFO GET /catalog/health HTTP 200 elapsed=10ms
+2026-12-02T10:14:06Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-3 elapsed=3003ms
+2026-12-02T10:14:06Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-3
+2026-12-02T10:14:06Z INFO GET /catalog/health HTTP 200 elapsed=11ms
+2026-12-02T10:14:08Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-4 elapsed=3004ms
+2026-12-02T10:14:08Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-4
+2026-12-02T10:14:08Z INFO GET /catalog/health HTTP 200 elapsed=12ms
+2026-12-02T10:14:10Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-5 elapsed=3005ms
+2026-12-02T10:14:10Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-5
+2026-12-02T10:14:10Z INFO GET /catalog/health HTTP 200 elapsed=13ms
+2026-12-02T10:14:12Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-6 elapsed=3006ms
+2026-12-02T10:14:12Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-6
+2026-12-02T10:14:12Z INFO GET /catalog/health HTTP 200 elapsed=14ms
+2026-12-02T10:14:14Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-7 elapsed=3007ms
+2026-12-02T10:14:14Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-7
+2026-12-02T10:14:14Z INFO GET /catalog/health HTTP 200 elapsed=15ms
+2026-12-02T10:14:16Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-8 elapsed=3008ms
+2026-12-02T10:14:16Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-8
+2026-12-02T10:14:16Z INFO GET /catalog/health HTTP 200 elapsed=16ms
+2026-12-02T10:14:18Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-9 elapsed=3009ms
+2026-12-02T10:14:18Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-9
+2026-12-02T10:14:18Z INFO GET /catalog/health HTTP 200 elapsed=17ms
+2026-12-02T10:14:20Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-10 elapsed=3010ms
+2026-12-02T10:14:20Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-10
+2026-12-02T10:14:20Z INFO GET /catalog/health HTTP 200 elapsed=18ms
+2026-12-02T10:14:22Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-11 elapsed=3011ms
+2026-12-02T10:14:22Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-11
+2026-12-02T10:14:22Z INFO GET /catalog/health HTTP 200 elapsed=19ms
+2026-12-02T10:14:24Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-12 elapsed=3012ms
+2026-12-02T10:14:24Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-12
+2026-12-02T10:14:24Z INFO GET /catalog/health HTTP 200 elapsed=20ms
+2026-12-02T10:14:25Z WARN postgres lock wait on relation inventory; sessions blocked by backend=7319 application=inventory-reconcile state=idle in transaction wait_ms=3024
+2026-12-02T10:14:26Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-13 elapsed=3013ms
+2026-12-02T10:14:26Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-13
+2026-12-02T10:14:26Z INFO GET /catalog/health HTTP 200 elapsed=21ms
+2026-12-02T10:14:28Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-14 elapsed=3014ms
+2026-12-02T10:14:28Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-14
+2026-12-02T10:14:28Z INFO GET /catalog/health HTTP 200 elapsed=22ms
+2026-12-02T10:14:30Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-15 elapsed=3015ms
+2026-12-02T10:14:30Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-15
+2026-12-02T10:14:30Z INFO GET /catalog/health HTTP 200 elapsed=23ms
+2026-12-02T10:14:30Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-15 elapsed=3015ms
+2026-12-02T10:14:32Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-16 elapsed=3016ms
+2026-12-02T10:14:32Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-16
+2026-12-02T10:14:32Z INFO GET /catalog/health HTTP 200 elapsed=24ms
+2026-12-02T10:14:34Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-17 elapsed=3017ms
+2026-12-02T10:14:34Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-17
+2026-12-02T10:14:34Z INFO GET /catalog/health HTTP 200 elapsed=25ms
+2026-12-02T10:14:36Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-18 elapsed=3018ms
+2026-12-02T10:14:36Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-18
+2026-12-02T10:14:36Z INFO GET /catalog/health HTTP 200 elapsed=26ms
+2026-12-02T10:14:38Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-19 elapsed=3019ms
+2026-12-02T10:14:38Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-19
+2026-12-02T10:14:38Z INFO GET /catalog/health HTTP 200 elapsed=27ms
+2026-12-02T10:14:40Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-20 elapsed=3020ms
+2026-12-02T10:14:40Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-20
+2026-12-02T10:14:40Z INFO GET /catalog/health HTTP 200 elapsed=8ms
+2026-12-02T10:14:42Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-21 elapsed=3021ms
+2026-12-02T10:14:42Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-21
+2026-12-02T10:14:42Z INFO GET /catalog/health HTTP 200 elapsed=9ms
+2026-12-02T10:14:44Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-22 elapsed=3022ms
+2026-12-02T10:14:44Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-22
+2026-12-02T10:14:44Z INFO GET /catalog/health HTTP 200 elapsed=10ms
+2026-12-02T10:14:46Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-23 elapsed=3023ms
+2026-12-02T10:14:46Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-23
+2026-12-02T10:14:46Z INFO GET /catalog/health HTTP 200 elapsed=11ms
+2026-12-02T10:14:48Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-24 elapsed=3024ms
+2026-12-02T10:14:48Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-24
+2026-12-02T10:14:48Z INFO GET /catalog/health HTTP 200 elapsed=12ms
+2026-12-02T10:14:49Z WARN postgres lock wait on relation inventory; sessions blocked by backend=7319 application=inventory-reconcile state=idle in transaction wait_ms=3048
+2026-12-02T10:14:50Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-25 elapsed=3025ms
+2026-12-02T10:14:50Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-25
+2026-12-02T10:14:50Z INFO GET /catalog/health HTTP 200 elapsed=13ms
+2026-12-02T10:14:52Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-26 elapsed=3026ms
+2026-12-02T10:14:52Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-26
+2026-12-02T10:14:52Z INFO GET /catalog/health HTTP 200 elapsed=14ms
+2026-12-02T10:14:54Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-27 elapsed=3027ms
+2026-12-02T10:14:54Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-27
+2026-12-02T10:14:54Z INFO GET /catalog/health HTTP 200 elapsed=15ms
+2026-12-02T10:14:56Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-28 elapsed=3028ms
+2026-12-02T10:14:56Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-28
+2026-12-02T10:14:56Z INFO GET /catalog/health HTTP 200 elapsed=16ms
+2026-12-02T10:14:58Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-29 elapsed=3029ms
+2026-12-02T10:14:58Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-29
+2026-12-02T10:14:58Z INFO GET /catalog/health HTTP 200 elapsed=17ms
+2026-12-02T10:15:00Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-30 elapsed=3030ms
+2026-12-02T10:15:00Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-30
+2026-12-02T10:15:00Z INFO GET /catalog/health HTTP 200 elapsed=18ms
+2026-12-02T10:15:00Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-30 elapsed=3030ms
+2026-12-02T10:15:02Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-31 elapsed=3031ms
+2026-12-02T10:15:02Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-31
+2026-12-02T10:15:02Z INFO GET /catalog/health HTTP 200 elapsed=19ms
+2026-12-02T10:15:04Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-32 elapsed=3032ms
+2026-12-02T10:15:04Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-32
+2026-12-02T10:15:04Z INFO GET /catalog/health HTTP 200 elapsed=20ms
+2026-12-02T10:15:06Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-33 elapsed=3033ms
+2026-12-02T10:15:06Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-33
+2026-12-02T10:15:06Z INFO GET /catalog/health HTTP 200 elapsed=21ms
+2026-12-02T10:15:08Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-34 elapsed=3034ms
+2026-12-02T10:15:08Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-34
+2026-12-02T10:15:08Z INFO GET /catalog/health HTTP 200 elapsed=22ms
+2026-12-02T10:15:10Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-35 elapsed=3035ms
+2026-12-02T10:15:10Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-35
+2026-12-02T10:15:10Z INFO GET /catalog/health HTTP 200 elapsed=23ms
+2026-12-02T10:15:12Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-36 elapsed=3036ms
+2026-12-02T10:15:12Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-36
+2026-12-02T10:15:12Z INFO GET /catalog/health HTTP 200 elapsed=24ms
+2026-12-02T10:15:13Z WARN postgres lock wait on relation inventory; sessions blocked by backend=7319 application=inventory-reconcile state=idle in transaction wait_ms=3072
+2026-12-02T10:15:14Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-37 elapsed=3037ms
+2026-12-02T10:15:14Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-37
+2026-12-02T10:15:14Z INFO GET /catalog/health HTTP 200 elapsed=25ms
+2026-12-02T10:15:16Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-38 elapsed=3038ms
+2026-12-02T10:15:16Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-38
+2026-12-02T10:15:16Z INFO GET /catalog/health HTTP 200 elapsed=26ms
+2026-12-02T10:15:18Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-39 elapsed=3039ms
+2026-12-02T10:15:18Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-39
+2026-12-02T10:15:18Z INFO GET /catalog/health HTTP 200 elapsed=27ms
+2026-12-02T10:15:20Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-40 elapsed=3040ms
+2026-12-02T10:15:20Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-40
+2026-12-02T10:15:20Z INFO GET /catalog/health HTTP 200 elapsed=8ms
+2026-12-02T10:15:22Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-41 elapsed=3041ms
+2026-12-02T10:15:22Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-41
+2026-12-02T10:15:22Z INFO GET /catalog/health HTTP 200 elapsed=9ms
+2026-12-02T10:15:24Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-42 elapsed=3042ms
+2026-12-02T10:15:24Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-42
+2026-12-02T10:15:24Z INFO GET /catalog/health HTTP 200 elapsed=10ms
+2026-12-02T10:15:26Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-43 elapsed=3043ms
+2026-12-02T10:15:26Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-43
+2026-12-02T10:15:26Z INFO GET /catalog/health HTTP 200 elapsed=11ms
+2026-12-02T10:15:28Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-44 elapsed=3044ms
+2026-12-02T10:15:28Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-44
+2026-12-02T10:15:28Z INFO GET /catalog/health HTTP 200 elapsed=12ms
+2026-12-02T10:15:30Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-45 elapsed=3045ms
+2026-12-02T10:15:30Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-45
+2026-12-02T10:15:30Z INFO GET /catalog/health HTTP 200 elapsed=13ms
+2026-12-02T10:15:30Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-45 elapsed=3045ms
+2026-12-02T10:15:32Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-46 elapsed=3046ms
+2026-12-02T10:15:32Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-46
+2026-12-02T10:15:32Z INFO GET /catalog/health HTTP 200 elapsed=14ms
+2026-12-02T10:15:34Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-47 elapsed=3047ms
+2026-12-02T10:15:34Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-47
+2026-12-02T10:15:34Z INFO GET /catalog/health HTTP 200 elapsed=15ms
+2026-12-02T10:15:36Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-48 elapsed=3048ms
+2026-12-02T10:15:36Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-48
+2026-12-02T10:15:36Z INFO GET /catalog/health HTTP 200 elapsed=16ms
+2026-12-02T10:15:37Z WARN postgres lock wait on relation inventory; sessions blocked by backend=7319 application=inventory-reconcile state=idle in transaction wait_ms=3096
+2026-12-02T10:15:38Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-49 elapsed=3049ms
+2026-12-02T10:15:38Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-49
+2026-12-02T10:15:38Z INFO GET /catalog/health HTTP 200 elapsed=17ms
+2026-12-02T10:15:40Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-50 elapsed=3000ms
+2026-12-02T10:15:40Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-50
+2026-12-02T10:15:40Z INFO GET /catalog/health HTTP 200 elapsed=18ms
+2026-12-02T10:15:42Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-51 elapsed=3001ms
+2026-12-02T10:15:42Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-51
+2026-12-02T10:15:42Z INFO GET /catalog/health HTTP 200 elapsed=19ms
+2026-12-02T10:15:44Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-52 elapsed=3002ms
+2026-12-02T10:15:44Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-52
+2026-12-02T10:15:44Z INFO GET /catalog/health HTTP 200 elapsed=20ms
+2026-12-02T10:15:46Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-53 elapsed=3003ms
+2026-12-02T10:15:46Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-53
+2026-12-02T10:15:46Z INFO GET /catalog/health HTTP 200 elapsed=21ms
+2026-12-02T10:15:48Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-54 elapsed=3004ms
+2026-12-02T10:15:48Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-54
+2026-12-02T10:15:48Z INFO GET /catalog/health HTTP 200 elapsed=22ms
+2026-12-02T10:15:50Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-55 elapsed=3005ms
+2026-12-02T10:15:50Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-55
+2026-12-02T10:15:50Z INFO GET /catalog/health HTTP 200 elapsed=23ms
+2026-12-02T10:15:52Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-56 elapsed=3006ms
+2026-12-02T10:15:52Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-56
+2026-12-02T10:15:52Z INFO GET /catalog/health HTTP 200 elapsed=24ms
+2026-12-02T10:15:54Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-57 elapsed=3007ms
+2026-12-02T10:15:54Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-57
+2026-12-02T10:15:54Z INFO GET /catalog/health HTTP 200 elapsed=25ms
+2026-12-02T10:15:56Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-58 elapsed=3008ms
+2026-12-02T10:15:56Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-58
+2026-12-02T10:15:56Z INFO GET /catalog/health HTTP 200 elapsed=26ms
+2026-12-02T10:15:58Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-59 elapsed=3009ms
+2026-12-02T10:15:58Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-59
+2026-12-02T10:15:58Z INFO GET /catalog/health HTTP 200 elapsed=27ms
+2026-12-02T10:16:00Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-60 elapsed=3010ms
+2026-12-02T10:16:00Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-60
+2026-12-02T10:16:00Z INFO GET /catalog/health HTTP 200 elapsed=8ms
+2026-12-02T10:16:01Z WARN postgres lock wait on relation inventory; sessions blocked by backend=7319 application=inventory-reconcile state=idle in transaction wait_ms=3120
+2026-12-02T10:16:00Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-60 elapsed=3010ms
+2026-12-02T10:16:02Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-61 elapsed=3011ms
+2026-12-02T10:16:02Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-61
+2026-12-02T10:16:02Z INFO GET /catalog/health HTTP 200 elapsed=9ms
+2026-12-02T10:16:04Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-62 elapsed=3012ms
+2026-12-02T10:16:04Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-62
+2026-12-02T10:16:04Z INFO GET /catalog/health HTTP 200 elapsed=10ms
+2026-12-02T10:16:06Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-63 elapsed=3013ms
+2026-12-02T10:16:06Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-63
+2026-12-02T10:16:06Z INFO GET /catalog/health HTTP 200 elapsed=11ms
+2026-12-02T10:16:08Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-64 elapsed=3014ms
+2026-12-02T10:16:08Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-64
+2026-12-02T10:16:08Z INFO GET /catalog/health HTTP 200 elapsed=12ms
+2026-12-02T10:16:10Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-65 elapsed=3015ms
+2026-12-02T10:16:10Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-65
+2026-12-02T10:16:10Z INFO GET /catalog/health HTTP 200 elapsed=13ms
+2026-12-02T10:16:12Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-66 elapsed=3016ms
+2026-12-02T10:16:12Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-66
+2026-12-02T10:16:12Z INFO GET /catalog/health HTTP 200 elapsed=14ms
+2026-12-02T10:16:14Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-67 elapsed=3017ms
+2026-12-02T10:16:14Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-67
+2026-12-02T10:16:14Z INFO GET /catalog/health HTTP 200 elapsed=15ms
+2026-12-02T10:16:16Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-68 elapsed=3018ms
+2026-12-02T10:16:16Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-68
+2026-12-02T10:16:16Z INFO GET /catalog/health HTTP 200 elapsed=16ms
+2026-12-02T10:16:18Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-69 elapsed=3019ms
+2026-12-02T10:16:18Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-69
+2026-12-02T10:16:18Z INFO GET /catalog/health HTTP 200 elapsed=17ms
+2026-12-02T10:16:20Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-70 elapsed=3020ms
+2026-12-02T10:16:20Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-70
+2026-12-02T10:16:20Z INFO GET /catalog/health HTTP 200 elapsed=18ms
+2026-12-02T10:16:22Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-71 elapsed=3021ms
+2026-12-02T10:16:22Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-71
+2026-12-02T10:16:22Z INFO GET /catalog/health HTTP 200 elapsed=19ms
+2026-12-02T10:16:24Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-72 elapsed=3022ms
+2026-12-02T10:16:24Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-72
+2026-12-02T10:16:24Z INFO GET /catalog/health HTTP 200 elapsed=20ms
+2026-12-02T10:16:25Z WARN postgres lock wait on relation inventory; sessions blocked by backend=7319 application=inventory-reconcile state=idle in transaction wait_ms=3144
+2026-12-02T10:16:26Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-73 elapsed=3023ms
+2026-12-02T10:16:26Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-73
+2026-12-02T10:16:26Z INFO GET /catalog/health HTTP 200 elapsed=21ms
+2026-12-02T10:16:28Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-74 elapsed=3024ms
+2026-12-02T10:16:28Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-74
+2026-12-02T10:16:28Z INFO GET /catalog/health HTTP 200 elapsed=22ms
+2026-12-02T10:16:30Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-75 elapsed=3025ms
+2026-12-02T10:16:30Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-75
+2026-12-02T10:16:30Z INFO GET /catalog/health HTTP 200 elapsed=23ms
+2026-12-02T10:16:30Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-75 elapsed=3025ms
+2026-12-02T10:16:32Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-76 elapsed=3026ms
+2026-12-02T10:16:32Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-76
+2026-12-02T10:16:32Z INFO GET /catalog/health HTTP 200 elapsed=24ms
+2026-12-02T10:16:34Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-77 elapsed=3027ms
+2026-12-02T10:16:34Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-77
+2026-12-02T10:16:34Z INFO GET /catalog/health HTTP 200 elapsed=25ms
+2026-12-02T10:16:36Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-78 elapsed=3028ms
+2026-12-02T10:16:36Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-78
+2026-12-02T10:16:36Z INFO GET /catalog/health HTTP 200 elapsed=26ms
+2026-12-02T10:16:38Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-79 elapsed=3029ms
+2026-12-02T10:16:38Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-79
+2026-12-02T10:16:38Z INFO GET /catalog/health HTTP 200 elapsed=27ms
+2026-12-02T10:16:40Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-80 elapsed=3030ms
+2026-12-02T10:16:40Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-80
+2026-12-02T10:16:40Z INFO GET /catalog/health HTTP 200 elapsed=8ms
+2026-12-02T10:16:42Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-81 elapsed=3031ms
+2026-12-02T10:16:42Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-81
+2026-12-02T10:16:42Z INFO GET /catalog/health HTTP 200 elapsed=9ms
+2026-12-02T10:16:44Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-82 elapsed=3032ms
+2026-12-02T10:16:44Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-82
+2026-12-02T10:16:44Z INFO GET /catalog/health HTTP 200 elapsed=10ms
+2026-12-02T10:16:46Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-83 elapsed=3033ms
+2026-12-02T10:16:46Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-83
+2026-12-02T10:16:46Z INFO GET /catalog/health HTTP 200 elapsed=11ms
+2026-12-02T10:16:48Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-84 elapsed=3034ms
+2026-12-02T10:16:48Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-84
+2026-12-02T10:16:48Z INFO GET /catalog/health HTTP 200 elapsed=12ms
+2026-12-02T10:16:49Z WARN postgres lock wait on relation inventory; sessions blocked by backend=7319 application=inventory-reconcile state=idle in transaction wait_ms=3168
+2026-12-02T10:16:50Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-85 elapsed=3035ms
+2026-12-02T10:16:50Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-85
+2026-12-02T10:16:50Z INFO GET /catalog/health HTTP 200 elapsed=13ms
+2026-12-02T10:16:52Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-86 elapsed=3036ms
+2026-12-02T10:16:52Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-86
+2026-12-02T10:16:52Z INFO GET /catalog/health HTTP 200 elapsed=14ms
+2026-12-02T10:16:54Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-87 elapsed=3037ms
+2026-12-02T10:16:54Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-87
+2026-12-02T10:16:54Z INFO GET /catalog/health HTTP 200 elapsed=15ms
+2026-12-02T10:16:56Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-88 elapsed=3038ms
+2026-12-02T10:16:56Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-88
+2026-12-02T10:16:56Z INFO GET /catalog/health HTTP 200 elapsed=16ms
+2026-12-02T10:16:58Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-89 elapsed=3039ms
+2026-12-02T10:16:58Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-89
+2026-12-02T10:16:58Z INFO GET /catalog/health HTTP 200 elapsed=17ms
+2026-12-02T10:17:00Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-90 elapsed=3040ms
+2026-12-02T10:17:00Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-90
+2026-12-02T10:17:00Z INFO GET /catalog/health HTTP 200 elapsed=18ms
+2026-12-02T10:17:00Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-90 elapsed=3040ms
+2026-12-02T10:17:02Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-91 elapsed=3041ms
+2026-12-02T10:17:02Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-91
+2026-12-02T10:17:02Z INFO GET /catalog/health HTTP 200 elapsed=19ms
+2026-12-02T10:17:04Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-92 elapsed=3042ms
+2026-12-02T10:17:04Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-92
+2026-12-02T10:17:04Z INFO GET /catalog/health HTTP 200 elapsed=20ms
+2026-12-02T10:17:06Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-93 elapsed=3043ms
+2026-12-02T10:17:06Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-93
+2026-12-02T10:17:06Z INFO GET /catalog/health HTTP 200 elapsed=21ms
+2026-12-02T10:17:08Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-94 elapsed=3044ms
+2026-12-02T10:17:08Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-94
+2026-12-02T10:17:08Z INFO GET /catalog/health HTTP 200 elapsed=22ms
+2026-12-02T10:17:10Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-95 elapsed=3045ms
+2026-12-02T10:17:10Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-95
+2026-12-02T10:17:10Z INFO GET /catalog/health HTTP 200 elapsed=23ms
+2026-12-02T10:17:12Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-96 elapsed=3046ms
+2026-12-02T10:17:12Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-96
+2026-12-02T10:17:12Z INFO GET /catalog/health HTTP 200 elapsed=24ms
+2026-12-02T10:17:13Z WARN postgres lock wait on relation inventory; sessions blocked by backend=7319 application=inventory-reconcile state=idle in transaction wait_ms=3192
+2026-12-02T10:17:14Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-97 elapsed=3047ms
+2026-12-02T10:17:14Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-97
+2026-12-02T10:17:14Z INFO GET /catalog/health HTTP 200 elapsed=25ms
+2026-12-02T10:17:16Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-98 elapsed=3048ms
+2026-12-02T10:17:16Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-98
+2026-12-02T10:17:16Z INFO GET /catalog/health HTTP 200 elapsed=26ms
+2026-12-02T10:17:18Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-99 elapsed=3049ms
+2026-12-02T10:17:18Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-99
+2026-12-02T10:17:18Z INFO GET /catalog/health HTTP 200 elapsed=27ms
+2026-12-02T10:17:20Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-100 elapsed=3000ms
+2026-12-02T10:17:20Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-100
+2026-12-02T10:17:20Z INFO GET /catalog/health HTTP 200 elapsed=8ms
+2026-12-02T10:17:22Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-101 elapsed=3001ms
+2026-12-02T10:17:22Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-101
+2026-12-02T10:17:22Z INFO GET /catalog/health HTTP 200 elapsed=9ms
+2026-12-02T10:17:24Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-102 elapsed=3002ms
+2026-12-02T10:17:24Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-102
+2026-12-02T10:17:24Z INFO GET /catalog/health HTTP 200 elapsed=10ms
+2026-12-02T10:17:26Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-103 elapsed=3003ms
+2026-12-02T10:17:26Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-103
+2026-12-02T10:17:26Z INFO GET /catalog/health HTTP 200 elapsed=11ms
+2026-12-02T10:17:28Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-104 elapsed=3004ms
+2026-12-02T10:17:28Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-104
+2026-12-02T10:17:28Z INFO GET /catalog/health HTTP 200 elapsed=12ms
+2026-12-02T10:17:30Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-105 elapsed=3005ms
+2026-12-02T10:17:30Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-105
+2026-12-02T10:17:30Z INFO GET /catalog/health HTTP 200 elapsed=13ms
+2026-12-02T10:17:30Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-105 elapsed=3005ms
+2026-12-02T10:17:32Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-106 elapsed=3006ms
+2026-12-02T10:17:32Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-106
+2026-12-02T10:17:32Z INFO GET /catalog/health HTTP 200 elapsed=14ms
+2026-12-02T10:17:34Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-107 elapsed=3007ms
+2026-12-02T10:17:34Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-107
+2026-12-02T10:17:34Z INFO GET /catalog/health HTTP 200 elapsed=15ms
+2026-12-02T10:17:36Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-108 elapsed=3008ms
+2026-12-02T10:17:36Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-108
+2026-12-02T10:17:36Z INFO GET /catalog/health HTTP 200 elapsed=16ms
+2026-12-02T10:17:37Z WARN postgres lock wait on relation inventory; sessions blocked by backend=7319 application=inventory-reconcile state=idle in transaction wait_ms=3216
+2026-12-02T10:17:38Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-109 elapsed=3009ms
+2026-12-02T10:17:38Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-109
+2026-12-02T10:17:38Z INFO GET /catalog/health HTTP 200 elapsed=17ms
+2026-12-02T10:17:40Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-110 elapsed=3010ms
+2026-12-02T10:17:40Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-110
+2026-12-02T10:17:40Z INFO GET /catalog/health HTTP 200 elapsed=18ms
+2026-12-02T10:17:42Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-111 elapsed=3011ms
+2026-12-02T10:17:42Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-111
+2026-12-02T10:17:42Z INFO GET /catalog/health HTTP 200 elapsed=19ms
+2026-12-02T10:17:44Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-112 elapsed=3012ms
+2026-12-02T10:17:44Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-112
+2026-12-02T10:17:44Z INFO GET /catalog/health HTTP 200 elapsed=20ms
+2026-12-02T10:17:46Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-113 elapsed=3013ms
+2026-12-02T10:17:46Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-113
+2026-12-02T10:17:46Z INFO GET /catalog/health HTTP 200 elapsed=21ms
+2026-12-02T10:17:48Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-114 elapsed=3014ms
+2026-12-02T10:17:48Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-114
+2026-12-02T10:17:48Z INFO GET /catalog/health HTTP 200 elapsed=22ms
+2026-12-02T10:17:50Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-115 elapsed=3015ms
+2026-12-02T10:17:50Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-115
+2026-12-02T10:17:50Z INFO GET /catalog/health HTTP 200 elapsed=23ms
+2026-12-02T10:17:52Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-116 elapsed=3016ms
+2026-12-02T10:17:52Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-116
+2026-12-02T10:17:52Z INFO GET /catalog/health HTTP 200 elapsed=24ms
+2026-12-02T10:17:54Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-117 elapsed=3017ms
+2026-12-02T10:17:54Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-117
+2026-12-02T10:17:54Z INFO GET /catalog/health HTTP 200 elapsed=25ms
+2026-12-02T10:17:56Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-118 elapsed=3018ms
+2026-12-02T10:17:56Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-118
+2026-12-02T10:17:56Z INFO GET /catalog/health HTTP 200 elapsed=26ms
+2026-12-02T10:17:58Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-119 elapsed=3019ms
+2026-12-02T10:17:58Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-119
+2026-12-02T10:17:58Z INFO GET /catalog/health HTTP 200 elapsed=27ms
+2026-12-02T10:18:00Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-120 elapsed=3020ms
+2026-12-02T10:18:00Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-120
+2026-12-02T10:18:00Z INFO GET /catalog/health HTTP 200 elapsed=8ms
+2026-12-02T10:18:01Z WARN postgres lock wait on relation inventory; sessions blocked by backend=7319 application=inventory-reconcile state=idle in transaction wait_ms=3240
+2026-12-02T10:18:00Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-120 elapsed=3020ms
+2026-12-02T10:18:02Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-121 elapsed=3021ms
+2026-12-02T10:18:02Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-121
+2026-12-02T10:18:02Z INFO GET /catalog/health HTTP 200 elapsed=9ms
+2026-12-02T10:18:04Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-122 elapsed=3022ms
+2026-12-02T10:18:04Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-122
+2026-12-02T10:18:04Z INFO GET /catalog/health HTTP 200 elapsed=10ms
+2026-12-02T10:18:06Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-123 elapsed=3023ms
+2026-12-02T10:18:06Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-123
+2026-12-02T10:18:06Z INFO GET /catalog/health HTTP 200 elapsed=11ms
+2026-12-02T10:18:08Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-124 elapsed=3024ms
+2026-12-02T10:18:08Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-124
+2026-12-02T10:18:08Z INFO GET /catalog/health HTTP 200 elapsed=12ms
+2026-12-02T10:18:10Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-125 elapsed=3025ms
+2026-12-02T10:18:10Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-125
+2026-12-02T10:18:10Z INFO GET /catalog/health HTTP 200 elapsed=13ms
+2026-12-02T10:18:12Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-126 elapsed=3026ms
+2026-12-02T10:18:12Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-126
+2026-12-02T10:18:12Z INFO GET /catalog/health HTTP 200 elapsed=14ms
+2026-12-02T10:18:14Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-127 elapsed=3027ms
+2026-12-02T10:18:14Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-127
+2026-12-02T10:18:14Z INFO GET /catalog/health HTTP 200 elapsed=15ms
+2026-12-02T10:18:16Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-128 elapsed=3028ms
+2026-12-02T10:18:16Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-128
+2026-12-02T10:18:16Z INFO GET /catalog/health HTTP 200 elapsed=16ms
+2026-12-02T10:18:18Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-129 elapsed=3029ms
+2026-12-02T10:18:18Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-129
+2026-12-02T10:18:18Z INFO GET /catalog/health HTTP 200 elapsed=17ms
+2026-12-02T10:18:20Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-130 elapsed=3030ms
+2026-12-02T10:18:20Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-130
+2026-12-02T10:18:20Z INFO GET /catalog/health HTTP 200 elapsed=18ms
+2026-12-02T10:18:22Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-131 elapsed=3031ms
+2026-12-02T10:18:22Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-131
+2026-12-02T10:18:22Z INFO GET /catalog/health HTTP 200 elapsed=19ms
+2026-12-02T10:18:24Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-132 elapsed=3032ms
+2026-12-02T10:18:24Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-132
+2026-12-02T10:18:24Z INFO GET /catalog/health HTTP 200 elapsed=20ms
+2026-12-02T10:18:25Z WARN postgres lock wait on relation inventory; sessions blocked by backend=7319 application=inventory-reconcile state=idle in transaction wait_ms=3264
+2026-12-02T10:18:26Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-133 elapsed=3033ms
+2026-12-02T10:18:26Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-133
+2026-12-02T10:18:26Z INFO GET /catalog/health HTTP 200 elapsed=21ms
+2026-12-02T10:18:28Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-134 elapsed=3034ms
+2026-12-02T10:18:28Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-134
+2026-12-02T10:18:28Z INFO GET /catalog/health HTTP 200 elapsed=22ms
+2026-12-02T10:18:30Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-135 elapsed=3035ms
+2026-12-02T10:18:30Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-135
+2026-12-02T10:18:30Z INFO GET /catalog/health HTTP 200 elapsed=23ms
+2026-12-02T10:18:30Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-135 elapsed=3035ms
+2026-12-02T10:18:32Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-136 elapsed=3036ms
+2026-12-02T10:18:32Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-136
+2026-12-02T10:18:32Z INFO GET /catalog/health HTTP 200 elapsed=24ms
+2026-12-02T10:18:34Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-137 elapsed=3037ms
+2026-12-02T10:18:34Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-137
+2026-12-02T10:18:34Z INFO GET /catalog/health HTTP 200 elapsed=25ms
+2026-12-02T10:18:36Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-138 elapsed=3038ms
+2026-12-02T10:18:36Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-138
+2026-12-02T10:18:36Z INFO GET /catalog/health HTTP 200 elapsed=26ms
+2026-12-02T10:18:38Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-139 elapsed=3039ms
+2026-12-02T10:18:38Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-139
+2026-12-02T10:18:38Z INFO GET /catalog/health HTTP 200 elapsed=27ms
+2026-12-02T10:18:40Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-140 elapsed=3040ms
+2026-12-02T10:18:40Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-140
+2026-12-02T10:18:40Z INFO GET /catalog/health HTTP 200 elapsed=8ms
+2026-12-02T10:18:42Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-141 elapsed=3041ms
+2026-12-02T10:18:42Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-141
+2026-12-02T10:18:42Z INFO GET /catalog/health HTTP 200 elapsed=9ms
+2026-12-02T10:18:44Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-142 elapsed=3042ms
+2026-12-02T10:18:44Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-142
+2026-12-02T10:18:44Z INFO GET /catalog/health HTTP 200 elapsed=10ms
+2026-12-02T10:18:46Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-143 elapsed=3043ms
+2026-12-02T10:18:46Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-143
+2026-12-02T10:18:46Z INFO GET /catalog/health HTTP 200 elapsed=11ms
+2026-12-02T10:18:48Z ERROR postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=db-144 elapsed=3044ms
+2026-12-02T10:18:48Z ERROR checkout HTTP 504 operation=inventory_update request_id=db-144
+2026-12-02T10:18:48Z INFO GET /catalog/health HTTP 200 elapsed=12ms
+2026-12-02T10:18:49Z WARN postgres lock wait on relation inventory; sessions blocked by backend=7319 application=inventory-reconcile state=idle in transaction wait_ms=3288
+2026-12-02T10:18:53Z INFO maintenance transaction rolled back; inventory lock released
+2026-12-02T10:18:54Z INFO inventory updates resumed; checkout HTTP 200

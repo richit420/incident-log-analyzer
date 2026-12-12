@@ -1,0 +1,17 @@
+{
+  "name": "incident-log-analyzer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server/local.mjs",
+    "dev": "node server/local.mjs",
+    "test": "node --test",
+    "benchmark": "node scripts/benchmark.mjs",
+    "samples": "node scripts/generate-samples.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "dependencies": { "js-tiktoken": "1.0.21" },
+  "devDependencies": { "esbuild": "0.27.0" }
+}

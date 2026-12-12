@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compress noisy logs and trace incidents back to their strongest evidence.">
+  <title>Incident Log Analyzer</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" type="module"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">›_</span> Incident Log Analyzer</a>
+      <span class="status" id="engine-status">Checking analysis engine</span>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">ON-CALL TOOLKIT</p>
+        <h1 id="page-title">Incident triage</h1>
+        <p class="intro">Turn noisy application and server logs into a timeline, ranked hypotheses, and next debugging steps.</p>
+      </div>
+    </section>
+
+    <section class="panel input-panel" aria-labelledby="log-title">
+      <div class="panel-head">
+        <div>
+          <h2 id="log-title">Log input</h2>
+          <p id="log-help">Paste logs or open a text file up to 2 MiB.</p>
+        </div>
+        <label class="upload button-secondary">Upload file<input id="upload" type="file" accept=".log,.txt,text/plain"></label>
+      </div>
+      <form id="incident-form">
+        <label for="logs" class="sr-only">Paste raw incident logs</label>
+        <div class="editor">
+          <div class="editor-head"><span id="source-name">Pasted logs</span><span id="line-count">0 lines</span></div>
+          <textarea id="logs" placeholder="Paste application, Nginx, or database logs…" aria-describedby="log-help" spellcheck="false" required></textarea>
+        </div>
+        <div class="controls">
+          <label>Sample incident
+            <select id="samples">
+              <option value="">Choose a sample</option>
+              <option value="nginx-upstream">Nginx · Upstream errors</option>
+              <option value="python-config">Python · Traceback</option>
+              <option value="db-lock">PostgreSQL · Timeouts</option>
+            </select>
+          </label>
+          <label>Top patterns <input id="top-n" type="number" min="1" max="20" value="10" required></label>
+          <label>Analysis mode
+            <select id="mode">
+              <option value="rules">Local rules</option>
+              <option value="live" id="live-option" disabled>Live AI · Model not configured</option>
+            </select>
+          </label>
+          <button class="primary" id="analyze" type="submit">Analyze incident</button>
+        </div>
+      </form>
+      <div id="message" role="status" aria-live="polite"></div>
+    </section>
+
+    <section class="results" id="results" aria-labelledby="result-title" hidden>
+      <div class="result-head">
+        <div><h2 id="result-title">Incident analysis</h2><p id="result-caption"></p></div>
+        <button id="download" class="button-secondary" type="button">Download JSON</button>
+      </div>
+      <dl class="metrics">
+        <div><dt>Raw log tokens</dt><dd id="metric-raw"></dd></div>
+        <div><dt>Condensed tokens</dt><dd id="metric-condensed"></dd></div>
+        <div class="savings"><dt>Token reduction</dt><dd id="metric-reduction"></dd></div>
+        <div><dt>Exact duplicates</dt><dd id="metric-dedup"></dd></div>
+      </dl>
+      <div class="result-grid">
+        <details class="panel timeline-panel" open>
+          <summary><span><span class="section-title">Incident timeline</span><span class="subtext" id="timeline-count"></span></span></summary>
+          <div class="timeline-body">
+            <div class="legend"><span class="severity critical">Critical</span><span class="severity error">Error</span><span class="severity warn">Warn</span><span class="severity info">Info</span><span class="severity debug">Debug</span></div>
+            <ol class="timeline" id="timeline"></ol>
+          </div>
+        </details>
+        <div class="right-col">
+          <section class="panel output-panel" aria-labelledby="hypothesis-title">
+            <h3 id="hypothesis-title">Likely root causes</h3>
+            <ol class="hypotheses" id="hypotheses"></ol>
+          </section>
+          <section class="panel output-panel" aria-labelledby="next-title">
+            <h3 id="next-title">Next debugging steps</h3>
+            <ol class="steps" id="steps"></ol>
+          </section>
+        </div>
+      </div>
+      <details class="panel evidence-panel" id="patterns-panel">
+        <summary><span><span class="section-title">Condensed evidence</span><span class="subtext" id="pattern-count"></span></span></summary>
+        <div class="table-scroll">
+          <table>
+            <caption class="sr-only">Retained log patterns with counts and occurrence timestamps</caption>
+            <thead><tr><th scope="col">Pattern</th><th scope="col">Severity</th><th scope="col">Count</th><th scope="col">First seen (UTC)</th><th scope="col">Last seen (UTC)</th></tr></thead>
+            <tbody id="patterns"></tbody>
+          </table>
+        </div>
+      </details>
+    </section>
+  </main>
+</body>
+</html>

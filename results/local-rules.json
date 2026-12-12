@@ -1,0 +1,364 @@
+{
+  "mode": "local-rules",
+  "method": "Top-ranked hypothesis must match every concept group and cite at least one planted clue.",
+  "rawTokens": 67587,
+  "summaryTokens": 1740,
+  "reduction": 97.42554041457677,
+  "correct": 3,
+  "total": 3,
+  "cases": [
+    {
+      "id": "nginx-upstream",
+      "name": "Nginx upstream mismatch",
+      "planted": "Nginx targeted port 8081 after a reload while the backend listened on 8080.",
+      "lines": 526,
+      "rawTokens": 34805,
+      "summaryTokens": 636,
+      "reduction": 98.17267633960638,
+      "tokenBudget": 1800,
+      "encoding": "o200k_base",
+      "recognized": true,
+      "evidenceRetained": true,
+      "citedClue": true,
+      "patternCount": 9,
+      "keptPatterns": 9,
+      "exactDuplicates": 10,
+      "topHypothesis": "Nginx upstream port mismatch (8081 vs. 8080)",
+      "evidenceIds": [
+        "P5",
+        "P2",
+        "P8",
+        "P1"
+      ],
+      "analysis": {
+        "timeline": [
+          {
+            "pattern_id": "P1",
+            "timestamp": "2026-12-02T10:13:43Z",
+            "title": "backend[orders-api] listening on 127.0.0.1:8080; health probes passing",
+            "detail": "1 occurrence after deduplication. Last seen 2026-12-02T10:13:43Z.",
+            "severity": "INFO",
+            "count": 1
+          },
+          {
+            "pattern_id": "P2",
+            "timestamp": "2026-12-02T10:13:56Z",
+            "title": "deploy gateway config changed upstream orders-api target to 127.0.0.1:8081",
+            "detail": "1 occurrence after deduplication. Last seen 2026-12-02T10:13:56Z.",
+            "severity": "WARN",
+            "count": 1
+          },
+          {
+            "pattern_id": "P3",
+            "timestamp": "2026-12-02T10:13:58Z",
+            "title": "nginx config reloaded generation=42",
+            "detail": "1 occurrence after deduplication. Last seen 2026-12-02T10:13:58Z.",
+            "severity": "INFO",
+            "count": 1
+          },
+          {
+            "pattern_id": "P4",
+            "timestamp": "2026-12-02T10:13:59Z",
+            "title": "TLS certificate renewal due in 21 days",
+            "detail": "1 occurrence after deduplication. Last seen 2026-12-02T10:13:59Z.",
+            "severity": "WARN",
+            "count": 1
+          },
+          {
+            "pattern_id": "P5",
+            "timestamp": "2026-12-02T10:14:00Z",
+            "title": "connect() failed (111: Connection refused) while connecting to upstream, client=<ip>, server: lab.example, request: \"GET /orders/<id> HTTP/1.1\", upstream: \"http://127.0.0.1:8081/orders/<id>\", host: \"lab.example\"",
+            "detail": "170 occurrences after deduplication. Last seen 2026-12-02T10:19:38Z.",
+            "severity": "ERROR",
+            "count": 170
+          },
+          {
+            "pattern_id": "P6",
+            "timestamp": "2026-12-02T10:14:00Z",
+            "title": "GET /orders/<id> HTTP 502",
+            "detail": "170 occurrences after deduplication. Last seen 2026-12-02T10:19:38Z.",
+            "severity": "ERROR",
+            "count": 170
+          },
+          {
+            "pattern_id": "P7",
+            "timestamp": "2026-12-02T10:14:00Z",
+            "title": "GET /health HTTP 200",
+            "detail": "170 occurrences after deduplication. Last seen 2026-12-02T10:19:38Z.",
+            "severity": "INFO",
+            "count": 170
+          },
+          {
+            "pattern_id": "P8",
+            "timestamp": "2026-12-02T10:19:41Z",
+            "title": "rollback restored gateway upstream to 127.0.0.1:8080; orders HTTP 200",
+            "detail": "1 occurrence after deduplication. Last seen 2026-12-02T10:19:41Z.",
+            "severity": "INFO",
+            "count": 1
+          },
+          {
+            "pattern_id": "P9",
+            "timestamp": "2026-12-02T10:19:42Z",
+            "title": "GET /orders/<id> HTTP 200",
+            "detail": "1 occurrence after deduplication. Last seen 2026-12-02T10:19:42Z.",
+            "severity": "INFO",
+            "count": 1
+          }
+        ],
+        "hypotheses": [
+          {
+            "title": "Nginx upstream port mismatch (8081 vs. 8080)",
+            "confidence": "high",
+            "rationale": "Nginx attempted port 8081, while the backend logs say it was listening on port 8080. Refused upstream connections explain the gateway errors.",
+            "evidence_ids": [
+              "P5",
+              "P2",
+              "P8",
+              "P1"
+            ]
+          }
+        ],
+        "next_steps": [
+          {
+            "action": "Compare the Nginx upstream address and port with the backend's active listening sockets.",
+            "reason": "The proxy could not open a connection to its configured backend. Compare the target with the app's listener to verify a port mismatch or an unavailable listener."
+          },
+          {
+            "action": "Compare the earliest error against the deployment, service metrics, and dependent service logs.",
+            "reason": "Check which component changed first and whether its symptoms align with user impact."
+          }
+        ]
+      }
+    },
+    {
+      "id": "python-config",
+      "name": "Python configuration failure",
+      "planted": "Revision v49 omitted the required PAYMENT_API_KEY environment variable.",
+      "lines": 1107,
+      "rawTokens": 17596,
+      "summaryTokens": 501,
+      "reduction": 97.15276199136167,
+      "tokenBudget": 1800,
+      "encoding": "o200k_base",
+      "recognized": true,
+      "evidenceRetained": true,
+      "citedClue": true,
+      "patternCount": 7,
+      "keptPatterns": 7,
+      "exactDuplicates": 7,
+      "topHypothesis": "Missing required Python environment variable",
+      "evidenceIds": [
+        "P4",
+        "P2",
+        "P1",
+        "P6"
+      ],
+      "analysis": {
+        "timeline": [
+          {
+            "pattern_id": "P1",
+            "timestamp": "2026-12-02T10:13:48Z",
+            "title": "deploy checkout-api revision=v49 moved payment secrets into a new deployment manifest",
+            "detail": "1 occurrence after deduplication. Last seen 2026-12-02T10:13:48Z.",
+            "severity": "INFO",
+            "count": 1
+          },
+          {
+            "pattern_id": "P2",
+            "timestamp": "2026-12-02T10:13:57Z",
+            "title": "config validation: required environment variable PAYMENT_API_KEY is missing",
+            "detail": "1 occurrence after deduplication. Last seen 2026-12-02T10:13:57Z.",
+            "severity": "WARN",
+            "count": 1
+          },
+          {
+            "pattern_id": "P3",
+            "timestamp": "2026-12-02T10:13:59Z",
+            "title": "metrics collector retry: exporter HTTP 429",
+            "detail": "12 occurrences after deduplication. Last seen 2026-12-02T10:19:31Z.",
+            "severity": "WARN",
+            "count": 12
+          },
+          {
+            "pattern_id": "P4",
+            "timestamp": "2026-12-02T10:14:00Z",
+            "title": "KeyError",
+            "detail": "115 occurrences after deduplication. Last seen 2026-12-02T10:19:42Z.",
+            "severity": "ERROR",
+            "count": 115
+          },
+          {
+            "pattern_id": "P5",
+            "timestamp": "2026-12-02T10:14:01Z",
+            "title": "checkout HTTP 500 route=/charge request_id=<id> elapsed=<n>",
+            "detail": "115 occurrences after deduplication. Last seen 2026-12-02T10:19:43Z.",
+            "severity": "ERROR",
+            "count": 115
+          },
+          {
+            "pattern_id": "P6",
+            "timestamp": "2026-12-02T10:19:50Z",
+            "title": "rollback restored deployment secret mapping; checkout HTTP 200",
+            "detail": "1 occurrence after deduplication. Last seen 2026-12-02T10:19:50Z.",
+            "severity": "INFO",
+            "count": 1
+          },
+          {
+            "pattern_id": "P7",
+            "timestamp": "2026-12-02T10:19:51Z",
+            "title": "payment client initialized",
+            "detail": "1 occurrence after deduplication. Last seen 2026-12-02T10:19:51Z.",
+            "severity": "INFO",
+            "count": 1
+          }
+        ],
+        "hypotheses": [
+          {
+            "title": "Missing required Python environment variable",
+            "confidence": "high",
+            "rationale": "The traceback or config log shows a missing environment value. The deployment context helps identify when it was introduced.",
+            "evidence_ids": [
+              "P4",
+              "P2",
+              "P1",
+              "P6"
+            ]
+          }
+        ],
+        "next_steps": [
+          {
+            "action": "Check that the required variable is present in the deployment and secret reference without printing its value.",
+            "reason": "The traceback or config log shows a missing environment value. The deployment context helps identify when it was introduced."
+          },
+          {
+            "action": "Compare the earliest error against the deployment, service metrics, and dependent service logs.",
+            "reason": "Check which component changed first and whether its symptoms align with user impact."
+          }
+        ]
+      }
+    },
+    {
+      "id": "db-lock",
+      "name": "Database lock and timeout",
+      "planted": "The reconciliation job left backend 7319 idle in a transaction, blocking inventory updates until they timed out.",
+      "lines": 463,
+      "rawTokens": 15186,
+      "summaryTokens": 603,
+      "reduction": 96.02923745555117,
+      "tokenBudget": 1800,
+      "encoding": "o200k_base",
+      "recognized": true,
+      "evidenceRetained": true,
+      "citedClue": true,
+      "patternCount": 9,
+      "keptPatterns": 9,
+      "exactDuplicates": 10,
+      "topHypothesis": "Database lock contention from a blocking transaction",
+      "evidenceIds": [
+        "P7",
+        "P2",
+        "P4",
+        "P8"
+      ],
+      "analysis": {
+        "timeline": [
+          {
+            "pattern_id": "P1",
+            "timestamp": "2026-12-02T10:13:36Z",
+            "title": "maintenance deploy started inventory reconciliation",
+            "detail": "1 occurrence after deduplication. Last seen 2026-12-02T10:13:36Z.",
+            "severity": "INFO",
+            "count": 1
+          },
+          {
+            "pattern_id": "P2",
+            "timestamp": "2026-12-02T10:13:53Z",
+            "title": "postgres lock wait on relation inventory; sessions blocked by backend=7319 application=inventory-reconcile state=idle in transaction",
+            "detail": "1 occurrence after deduplication. Last seen 2026-12-02T10:13:53Z.",
+            "severity": "WARN",
+            "count": 1
+          },
+          {
+            "pattern_id": "P3",
+            "timestamp": "2026-12-02T10:13:57Z",
+            "title": "replica replay delay detected duration=<n>",
+            "detail": "1 occurrence after deduplication. Last seen 2026-12-02T10:13:57Z.",
+            "severity": "WARN",
+            "count": 1
+          },
+          {
+            "pattern_id": "P4",
+            "timestamp": "2026-12-02T10:14:00Z",
+            "title": "postgres canceling statement due to statement timeout sqlstate=57014 operation=inventory_update request_id=<id> elapsed=<n>",
+            "detail": "145 occurrences after deduplication. Last seen 2026-12-02T10:18:48Z.",
+            "severity": "ERROR",
+            "count": 145
+          },
+          {
+            "pattern_id": "P5",
+            "timestamp": "2026-12-02T10:14:00Z",
+            "title": "checkout HTTP 504 operation=inventory_update request_id=<id>",
+            "detail": "145 occurrences after deduplication. Last seen 2026-12-02T10:18:48Z.",
+            "severity": "ERROR",
+            "count": 145
+          },
+          {
+            "pattern_id": "P6",
+            "timestamp": "2026-12-02T10:14:00Z",
+            "title": "GET /catalog/health HTTP 200 elapsed=<n>",
+            "detail": "145 occurrences after deduplication. Last seen 2026-12-02T10:18:48Z.",
+            "severity": "INFO",
+            "count": 145
+          },
+          {
+            "pattern_id": "P7",
+            "timestamp": "2026-12-02T10:14:01Z",
+            "title": "postgres lock wait on relation inventory; sessions blocked by backend=7319 application=inventory-reconcile state=idle in transaction wait_ms=<n>",
+            "detail": "13 occurrences after deduplication. Last seen 2026-12-02T10:18:49Z.",
+            "severity": "WARN",
+            "count": 13
+          },
+          {
+            "pattern_id": "P8",
+            "timestamp": "2026-12-02T10:18:53Z",
+            "title": "maintenance transaction rolled back; inventory lock released",
+            "detail": "1 occurrence after deduplication. Last seen 2026-12-02T10:18:53Z.",
+            "severity": "INFO",
+            "count": 1
+          },
+          {
+            "pattern_id": "P9",
+            "timestamp": "2026-12-02T10:18:54Z",
+            "title": "inventory updates resumed; checkout HTTP 200",
+            "detail": "1 occurrence after deduplication. Last seen 2026-12-02T10:18:54Z.",
+            "severity": "INFO",
+            "count": 1
+          }
+        ],
+        "hypotheses": [
+          {
+            "title": "Database lock contention from a blocking transaction",
+            "confidence": "high",
+            "rationale": "The database recorded a blocker or lock wait. The lock can hold queries open until application or statement timeouts fire.",
+            "evidence_ids": [
+              "P7",
+              "P2",
+              "P4",
+              "P8"
+            ]
+          }
+        ],
+        "next_steps": [
+          {
+            "action": "Inspect blocking relationships with pg_blocking_pids and pg_stat_activity, then check the blocker's transaction age.",
+            "reason": "The database recorded a blocker or lock wait. The lock can hold queries open until application or statement timeouts fire."
+          },
+          {
+            "action": "Compare the earliest error against the deployment, service metrics, and dependent service logs.",
+            "reason": "Check which component changed first and whether its symptoms align with user impact."
+          }
+        ]
+      }
+    }
+  ]
+}

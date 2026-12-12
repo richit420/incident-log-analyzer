@@ -1,0 +1,1107 @@
+2026-12-02T10:13:48Z INFO deploy checkout-api revision=v49 moved payment secrets into a new deployment manifest
+2026-12-02T10:13:57Z WARN config validation: required environment variable PAYMENT_API_KEY is missing
+2026-12-02T10:13:59Z WARN metrics collector retry: exporter HTTP 429
+2026-12-02T10:14:00Z ERROR checkout handler could not initialize request_id=py-0
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:14:01Z ERROR checkout HTTP 500 route=/charge request_id=py-0 elapsed=21ms
+2026-12-02T10:14:01Z WARN metrics collector retry: exporter HTTP 429
+2026-12-02T10:14:00Z ERROR checkout handler could not initialize request_id=py-0
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:14:03Z ERROR checkout handler could not initialize request_id=py-1
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:14:04Z ERROR checkout HTTP 500 route=/charge request_id=py-1 elapsed=22ms
+2026-12-02T10:14:06Z ERROR checkout handler could not initialize request_id=py-2
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:14:07Z ERROR checkout HTTP 500 route=/charge request_id=py-2 elapsed=23ms
+2026-12-02T10:14:09Z ERROR checkout handler could not initialize request_id=py-3
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:14:10Z ERROR checkout HTTP 500 route=/charge request_id=py-3 elapsed=24ms
+2026-12-02T10:14:12Z ERROR checkout handler could not initialize request_id=py-4
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:14:13Z ERROR checkout HTTP 500 route=/charge request_id=py-4 elapsed=25ms
+2026-12-02T10:14:15Z ERROR checkout handler could not initialize request_id=py-5
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:14:16Z ERROR checkout HTTP 500 route=/charge request_id=py-5 elapsed=26ms
+2026-12-02T10:14:18Z ERROR checkout handler could not initialize request_id=py-6
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:14:19Z ERROR checkout HTTP 500 route=/charge request_id=py-6 elapsed=27ms
+2026-12-02T10:14:21Z ERROR checkout handler could not initialize request_id=py-7
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:14:22Z ERROR checkout HTTP 500 route=/charge request_id=py-7 elapsed=28ms
+2026-12-02T10:14:24Z ERROR checkout handler could not initialize request_id=py-8
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:14:25Z ERROR checkout HTTP 500 route=/charge request_id=py-8 elapsed=29ms
+2026-12-02T10:14:27Z ERROR checkout handler could not initialize request_id=py-9
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:14:28Z ERROR checkout HTTP 500 route=/charge request_id=py-9 elapsed=30ms
+2026-12-02T10:14:30Z ERROR checkout handler could not initialize request_id=py-10
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:14:31Z ERROR checkout HTTP 500 route=/charge request_id=py-10 elapsed=31ms
+2026-12-02T10:14:33Z ERROR checkout handler could not initialize request_id=py-11
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:14:34Z ERROR checkout HTTP 500 route=/charge request_id=py-11 elapsed=32ms
+2026-12-02T10:14:34Z WARN metrics collector retry: exporter HTTP 429
+2026-12-02T10:14:36Z ERROR checkout handler could not initialize request_id=py-12
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:14:37Z ERROR checkout HTTP 500 route=/charge request_id=py-12 elapsed=33ms
+2026-12-02T10:14:39Z ERROR checkout handler could not initialize request_id=py-13
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:14:40Z ERROR checkout HTTP 500 route=/charge request_id=py-13 elapsed=34ms
+2026-12-02T10:14:42Z ERROR checkout handler could not initialize request_id=py-14
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:14:43Z ERROR checkout HTTP 500 route=/charge request_id=py-14 elapsed=35ms
+2026-12-02T10:14:45Z ERROR checkout handler could not initialize request_id=py-15
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:14:46Z ERROR checkout HTTP 500 route=/charge request_id=py-15 elapsed=36ms
+2026-12-02T10:14:48Z ERROR checkout handler could not initialize request_id=py-16
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:14:49Z ERROR checkout HTTP 500 route=/charge request_id=py-16 elapsed=37ms
+2026-12-02T10:14:51Z ERROR checkout handler could not initialize request_id=py-17
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:14:52Z ERROR checkout HTTP 500 route=/charge request_id=py-17 elapsed=38ms
+2026-12-02T10:14:54Z ERROR checkout handler could not initialize request_id=py-18
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:14:55Z ERROR checkout HTTP 500 route=/charge request_id=py-18 elapsed=39ms
+2026-12-02T10:14:57Z ERROR checkout handler could not initialize request_id=py-19
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:14:58Z ERROR checkout HTTP 500 route=/charge request_id=py-19 elapsed=40ms
+2026-12-02T10:14:57Z ERROR checkout handler could not initialize request_id=py-19
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:15:00Z ERROR checkout handler could not initialize request_id=py-20
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:15:01Z ERROR checkout HTTP 500 route=/charge request_id=py-20 elapsed=41ms
+2026-12-02T10:15:03Z ERROR checkout handler could not initialize request_id=py-21
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:15:04Z ERROR checkout HTTP 500 route=/charge request_id=py-21 elapsed=42ms
+2026-12-02T10:15:06Z ERROR checkout handler could not initialize request_id=py-22
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:15:07Z ERROR checkout HTTP 500 route=/charge request_id=py-22 elapsed=43ms
+2026-12-02T10:15:07Z WARN metrics collector retry: exporter HTTP 429
+2026-12-02T10:15:09Z ERROR checkout handler could not initialize request_id=py-23
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:15:10Z ERROR checkout HTTP 500 route=/charge request_id=py-23 elapsed=44ms
+2026-12-02T10:15:12Z ERROR checkout handler could not initialize request_id=py-24
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:15:13Z ERROR checkout HTTP 500 route=/charge request_id=py-24 elapsed=45ms
+2026-12-02T10:15:15Z ERROR checkout handler could not initialize request_id=py-25
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:15:16Z ERROR checkout HTTP 500 route=/charge request_id=py-25 elapsed=46ms
+2026-12-02T10:15:18Z ERROR checkout handler could not initialize request_id=py-26
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:15:19Z ERROR checkout HTTP 500 route=/charge request_id=py-26 elapsed=47ms
+2026-12-02T10:15:21Z ERROR checkout handler could not initialize request_id=py-27
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:15:22Z ERROR checkout HTTP 500 route=/charge request_id=py-27 elapsed=48ms
+2026-12-02T10:15:24Z ERROR checkout handler could not initialize request_id=py-28
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:15:25Z ERROR checkout HTTP 500 route=/charge request_id=py-28 elapsed=49ms
+2026-12-02T10:15:27Z ERROR checkout handler could not initialize request_id=py-29
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:15:28Z ERROR checkout HTTP 500 route=/charge request_id=py-29 elapsed=50ms
+2026-12-02T10:15:30Z ERROR checkout handler could not initialize request_id=py-30
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:15:31Z ERROR checkout HTTP 500 route=/charge request_id=py-30 elapsed=51ms
+2026-12-02T10:15:33Z ERROR checkout handler could not initialize request_id=py-31
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:15:34Z ERROR checkout HTTP 500 route=/charge request_id=py-31 elapsed=52ms
+2026-12-02T10:15:36Z ERROR checkout handler could not initialize request_id=py-32
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:15:37Z ERROR checkout HTTP 500 route=/charge request_id=py-32 elapsed=53ms
+2026-12-02T10:15:39Z ERROR checkout handler could not initialize request_id=py-33
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:15:40Z ERROR checkout HTTP 500 route=/charge request_id=py-33 elapsed=54ms
+2026-12-02T10:15:40Z WARN metrics collector retry: exporter HTTP 429
+2026-12-02T10:15:42Z ERROR checkout handler could not initialize request_id=py-34
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:15:43Z ERROR checkout HTTP 500 route=/charge request_id=py-34 elapsed=55ms
+2026-12-02T10:15:45Z ERROR checkout handler could not initialize request_id=py-35
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:15:46Z ERROR checkout HTTP 500 route=/charge request_id=py-35 elapsed=56ms
+2026-12-02T10:15:48Z ERROR checkout handler could not initialize request_id=py-36
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:15:49Z ERROR checkout HTTP 500 route=/charge request_id=py-36 elapsed=57ms
+2026-12-02T10:15:51Z ERROR checkout handler could not initialize request_id=py-37
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:15:52Z ERROR checkout HTTP 500 route=/charge request_id=py-37 elapsed=58ms
+2026-12-02T10:15:54Z ERROR checkout handler could not initialize request_id=py-38
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:15:55Z ERROR checkout HTTP 500 route=/charge request_id=py-38 elapsed=59ms
+2026-12-02T10:15:54Z ERROR checkout handler could not initialize request_id=py-38
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:15:57Z ERROR checkout handler could not initialize request_id=py-39
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:15:58Z ERROR checkout HTTP 500 route=/charge request_id=py-39 elapsed=60ms
+2026-12-02T10:16:00Z ERROR checkout handler could not initialize request_id=py-40
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:16:01Z ERROR checkout HTTP 500 route=/charge request_id=py-40 elapsed=61ms
+2026-12-02T10:16:03Z ERROR checkout handler could not initialize request_id=py-41
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:16:04Z ERROR checkout HTTP 500 route=/charge request_id=py-41 elapsed=62ms
+2026-12-02T10:16:06Z ERROR checkout handler could not initialize request_id=py-42
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:16:07Z ERROR checkout HTTP 500 route=/charge request_id=py-42 elapsed=63ms
+2026-12-02T10:16:09Z ERROR checkout handler could not initialize request_id=py-43
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:16:10Z ERROR checkout HTTP 500 route=/charge request_id=py-43 elapsed=64ms
+2026-12-02T10:16:12Z ERROR checkout handler could not initialize request_id=py-44
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:16:13Z ERROR checkout HTTP 500 route=/charge request_id=py-44 elapsed=65ms
+2026-12-02T10:16:13Z WARN metrics collector retry: exporter HTTP 429
+2026-12-02T10:16:15Z ERROR checkout handler could not initialize request_id=py-45
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:16:16Z ERROR checkout HTTP 500 route=/charge request_id=py-45 elapsed=66ms
+2026-12-02T10:16:18Z ERROR checkout handler could not initialize request_id=py-46
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:16:19Z ERROR checkout HTTP 500 route=/charge request_id=py-46 elapsed=67ms
+2026-12-02T10:16:21Z ERROR checkout handler could not initialize request_id=py-47
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:16:22Z ERROR checkout HTTP 500 route=/charge request_id=py-47 elapsed=68ms
+2026-12-02T10:16:24Z ERROR checkout handler could not initialize request_id=py-48
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:16:25Z ERROR checkout HTTP 500 route=/charge request_id=py-48 elapsed=69ms
+2026-12-02T10:16:27Z ERROR checkout handler could not initialize request_id=py-49
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:16:28Z ERROR checkout HTTP 500 route=/charge request_id=py-49 elapsed=70ms
+2026-12-02T10:16:30Z ERROR checkout handler could not initialize request_id=py-50
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:16:31Z ERROR checkout HTTP 500 route=/charge request_id=py-50 elapsed=71ms
+2026-12-02T10:16:33Z ERROR checkout handler could not initialize request_id=py-51
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:16:34Z ERROR checkout HTTP 500 route=/charge request_id=py-51 elapsed=21ms
+2026-12-02T10:16:36Z ERROR checkout handler could not initialize request_id=py-52
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:16:37Z ERROR checkout HTTP 500 route=/charge request_id=py-52 elapsed=22ms
+2026-12-02T10:16:39Z ERROR checkout handler could not initialize request_id=py-53
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:16:40Z ERROR checkout HTTP 500 route=/charge request_id=py-53 elapsed=23ms
+2026-12-02T10:16:42Z ERROR checkout handler could not initialize request_id=py-54
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:16:43Z ERROR checkout HTTP 500 route=/charge request_id=py-54 elapsed=24ms
+2026-12-02T10:16:45Z ERROR checkout handler could not initialize request_id=py-55
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:16:46Z ERROR checkout HTTP 500 route=/charge request_id=py-55 elapsed=25ms
+2026-12-02T10:16:46Z WARN metrics collector retry: exporter HTTP 429
+2026-12-02T10:16:48Z ERROR checkout handler could not initialize request_id=py-56
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:16:49Z ERROR checkout HTTP 500 route=/charge request_id=py-56 elapsed=26ms
+2026-12-02T10:16:51Z ERROR checkout handler could not initialize request_id=py-57
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:16:52Z ERROR checkout HTTP 500 route=/charge request_id=py-57 elapsed=27ms
+2026-12-02T10:16:51Z ERROR checkout handler could not initialize request_id=py-57
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:16:54Z ERROR checkout handler could not initialize request_id=py-58
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:16:55Z ERROR checkout HTTP 500 route=/charge request_id=py-58 elapsed=28ms
+2026-12-02T10:16:57Z ERROR checkout handler could not initialize request_id=py-59
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:16:58Z ERROR checkout HTTP 500 route=/charge request_id=py-59 elapsed=29ms
+2026-12-02T10:17:00Z ERROR checkout handler could not initialize request_id=py-60
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:17:01Z ERROR checkout HTTP 500 route=/charge request_id=py-60 elapsed=30ms
+2026-12-02T10:17:03Z ERROR checkout handler could not initialize request_id=py-61
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:17:04Z ERROR checkout HTTP 500 route=/charge request_id=py-61 elapsed=31ms
+2026-12-02T10:17:06Z ERROR checkout handler could not initialize request_id=py-62
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:17:07Z ERROR checkout HTTP 500 route=/charge request_id=py-62 elapsed=32ms
+2026-12-02T10:17:09Z ERROR checkout handler could not initialize request_id=py-63
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:17:10Z ERROR checkout HTTP 500 route=/charge request_id=py-63 elapsed=33ms
+2026-12-02T10:17:12Z ERROR checkout handler could not initialize request_id=py-64
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:17:13Z ERROR checkout HTTP 500 route=/charge request_id=py-64 elapsed=34ms
+2026-12-02T10:17:15Z ERROR checkout handler could not initialize request_id=py-65
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:17:16Z ERROR checkout HTTP 500 route=/charge request_id=py-65 elapsed=35ms
+2026-12-02T10:17:18Z ERROR checkout handler could not initialize request_id=py-66
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:17:19Z ERROR checkout HTTP 500 route=/charge request_id=py-66 elapsed=36ms
+2026-12-02T10:17:19Z WARN metrics collector retry: exporter HTTP 429
+2026-12-02T10:17:21Z ERROR checkout handler could not initialize request_id=py-67
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:17:22Z ERROR checkout HTTP 500 route=/charge request_id=py-67 elapsed=37ms
+2026-12-02T10:17:24Z ERROR checkout handler could not initialize request_id=py-68
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:17:25Z ERROR checkout HTTP 500 route=/charge request_id=py-68 elapsed=38ms
+2026-12-02T10:17:27Z ERROR checkout handler could not initialize request_id=py-69
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:17:28Z ERROR checkout HTTP 500 route=/charge request_id=py-69 elapsed=39ms
+2026-12-02T10:17:30Z ERROR checkout handler could not initialize request_id=py-70
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:17:31Z ERROR checkout HTTP 500 route=/charge request_id=py-70 elapsed=40ms
+2026-12-02T10:17:33Z ERROR checkout handler could not initialize request_id=py-71
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:17:34Z ERROR checkout HTTP 500 route=/charge request_id=py-71 elapsed=41ms
+2026-12-02T10:17:36Z ERROR checkout handler could not initialize request_id=py-72
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:17:37Z ERROR checkout HTTP 500 route=/charge request_id=py-72 elapsed=42ms
+2026-12-02T10:17:39Z ERROR checkout handler could not initialize request_id=py-73
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:17:40Z ERROR checkout HTTP 500 route=/charge request_id=py-73 elapsed=43ms
+2026-12-02T10:17:42Z ERROR checkout handler could not initialize request_id=py-74
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:17:43Z ERROR checkout HTTP 500 route=/charge request_id=py-74 elapsed=44ms
+2026-12-02T10:17:45Z ERROR checkout handler could not initialize request_id=py-75
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:17:46Z ERROR checkout HTTP 500 route=/charge request_id=py-75 elapsed=45ms
+2026-12-02T10:17:48Z ERROR checkout handler could not initialize request_id=py-76
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:17:49Z ERROR checkout HTTP 500 route=/charge request_id=py-76 elapsed=46ms
+2026-12-02T10:17:48Z ERROR checkout handler could not initialize request_id=py-76
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:17:51Z ERROR checkout handler could not initialize request_id=py-77
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:17:52Z ERROR checkout HTTP 500 route=/charge request_id=py-77 elapsed=47ms
+2026-12-02T10:17:52Z WARN metrics collector retry: exporter HTTP 429
+2026-12-02T10:17:54Z ERROR checkout handler could not initialize request_id=py-78
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:17:55Z ERROR checkout HTTP 500 route=/charge request_id=py-78 elapsed=48ms
+2026-12-02T10:17:57Z ERROR checkout handler could not initialize request_id=py-79
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:17:58Z ERROR checkout HTTP 500 route=/charge request_id=py-79 elapsed=49ms
+2026-12-02T10:18:00Z ERROR checkout handler could not initialize request_id=py-80
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:18:01Z ERROR checkout HTTP 500 route=/charge request_id=py-80 elapsed=50ms
+2026-12-02T10:18:03Z ERROR checkout handler could not initialize request_id=py-81
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:18:04Z ERROR checkout HTTP 500 route=/charge request_id=py-81 elapsed=51ms
+2026-12-02T10:18:06Z ERROR checkout handler could not initialize request_id=py-82
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:18:07Z ERROR checkout HTTP 500 route=/charge request_id=py-82 elapsed=52ms
+2026-12-02T10:18:09Z ERROR checkout handler could not initialize request_id=py-83
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:18:10Z ERROR checkout HTTP 500 route=/charge request_id=py-83 elapsed=53ms
+2026-12-02T10:18:12Z ERROR checkout handler could not initialize request_id=py-84
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:18:13Z ERROR checkout HTTP 500 route=/charge request_id=py-84 elapsed=54ms
+2026-12-02T10:18:15Z ERROR checkout handler could not initialize request_id=py-85
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:18:16Z ERROR checkout HTTP 500 route=/charge request_id=py-85 elapsed=55ms
+2026-12-02T10:18:18Z ERROR checkout handler could not initialize request_id=py-86
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:18:19Z ERROR checkout HTTP 500 route=/charge request_id=py-86 elapsed=56ms
+2026-12-02T10:18:21Z ERROR checkout handler could not initialize request_id=py-87
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:18:22Z ERROR checkout HTTP 500 route=/charge request_id=py-87 elapsed=57ms
+2026-12-02T10:18:24Z ERROR checkout handler could not initialize request_id=py-88
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:18:25Z ERROR checkout HTTP 500 route=/charge request_id=py-88 elapsed=58ms
+2026-12-02T10:18:25Z WARN metrics collector retry: exporter HTTP 429
+2026-12-02T10:18:27Z ERROR checkout handler could not initialize request_id=py-89
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:18:28Z ERROR checkout HTTP 500 route=/charge request_id=py-89 elapsed=59ms
+2026-12-02T10:18:30Z ERROR checkout handler could not initialize request_id=py-90
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:18:31Z ERROR checkout HTTP 500 route=/charge request_id=py-90 elapsed=60ms
+2026-12-02T10:18:33Z ERROR checkout handler could not initialize request_id=py-91
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:18:34Z ERROR checkout HTTP 500 route=/charge request_id=py-91 elapsed=61ms
+2026-12-02T10:18:36Z ERROR checkout handler could not initialize request_id=py-92
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:18:37Z ERROR checkout HTTP 500 route=/charge request_id=py-92 elapsed=62ms
+2026-12-02T10:18:39Z ERROR checkout handler could not initialize request_id=py-93
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:18:40Z ERROR checkout HTTP 500 route=/charge request_id=py-93 elapsed=63ms
+2026-12-02T10:18:42Z ERROR checkout handler could not initialize request_id=py-94
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:18:43Z ERROR checkout HTTP 500 route=/charge request_id=py-94 elapsed=64ms
+2026-12-02T10:18:45Z ERROR checkout handler could not initialize request_id=py-95
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:18:46Z ERROR checkout HTTP 500 route=/charge request_id=py-95 elapsed=65ms
+2026-12-02T10:18:45Z ERROR checkout handler could not initialize request_id=py-95
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:18:48Z ERROR checkout handler could not initialize request_id=py-96
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:18:49Z ERROR checkout HTTP 500 route=/charge request_id=py-96 elapsed=66ms
+2026-12-02T10:18:51Z ERROR checkout handler could not initialize request_id=py-97
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:18:52Z ERROR checkout HTTP 500 route=/charge request_id=py-97 elapsed=67ms
+2026-12-02T10:18:54Z ERROR checkout handler could not initialize request_id=py-98
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:18:55Z ERROR checkout HTTP 500 route=/charge request_id=py-98 elapsed=68ms
+2026-12-02T10:18:57Z ERROR checkout handler could not initialize request_id=py-99
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:18:58Z ERROR checkout HTTP 500 route=/charge request_id=py-99 elapsed=69ms
+2026-12-02T10:18:58Z WARN metrics collector retry: exporter HTTP 429
+2026-12-02T10:19:00Z ERROR checkout handler could not initialize request_id=py-100
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:19:01Z ERROR checkout HTTP 500 route=/charge request_id=py-100 elapsed=70ms
+2026-12-02T10:19:03Z ERROR checkout handler could not initialize request_id=py-101
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:19:04Z ERROR checkout HTTP 500 route=/charge request_id=py-101 elapsed=71ms
+2026-12-02T10:19:06Z ERROR checkout handler could not initialize request_id=py-102
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:19:07Z ERROR checkout HTTP 500 route=/charge request_id=py-102 elapsed=21ms
+2026-12-02T10:19:09Z ERROR checkout handler could not initialize request_id=py-103
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:19:10Z ERROR checkout HTTP 500 route=/charge request_id=py-103 elapsed=22ms
+2026-12-02T10:19:12Z ERROR checkout handler could not initialize request_id=py-104
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:19:13Z ERROR checkout HTTP 500 route=/charge request_id=py-104 elapsed=23ms
+2026-12-02T10:19:15Z ERROR checkout handler could not initialize request_id=py-105
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:19:16Z ERROR checkout HTTP 500 route=/charge request_id=py-105 elapsed=24ms
+2026-12-02T10:19:18Z ERROR checkout handler could not initialize request_id=py-106
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:19:19Z ERROR checkout HTTP 500 route=/charge request_id=py-106 elapsed=25ms
+2026-12-02T10:19:21Z ERROR checkout handler could not initialize request_id=py-107
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:19:22Z ERROR checkout HTTP 500 route=/charge request_id=py-107 elapsed=26ms
+2026-12-02T10:19:24Z ERROR checkout handler could not initialize request_id=py-108
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:19:25Z ERROR checkout HTTP 500 route=/charge request_id=py-108 elapsed=27ms
+2026-12-02T10:19:27Z ERROR checkout handler could not initialize request_id=py-109
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:19:28Z ERROR checkout HTTP 500 route=/charge request_id=py-109 elapsed=28ms
+2026-12-02T10:19:30Z ERROR checkout handler could not initialize request_id=py-110
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:19:31Z ERROR checkout HTTP 500 route=/charge request_id=py-110 elapsed=29ms
+2026-12-02T10:19:31Z WARN metrics collector retry: exporter HTTP 429
+2026-12-02T10:19:33Z ERROR checkout handler could not initialize request_id=py-111
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:19:34Z ERROR checkout HTTP 500 route=/charge request_id=py-111 elapsed=30ms
+2026-12-02T10:19:36Z ERROR checkout handler could not initialize request_id=py-112
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:19:37Z ERROR checkout HTTP 500 route=/charge request_id=py-112 elapsed=31ms
+2026-12-02T10:19:39Z ERROR checkout handler could not initialize request_id=py-113
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:19:40Z ERROR checkout HTTP 500 route=/charge request_id=py-113 elapsed=32ms
+2026-12-02T10:19:42Z ERROR checkout handler could not initialize request_id=py-114
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:19:43Z ERROR checkout HTTP 500 route=/charge request_id=py-114 elapsed=33ms
+2026-12-02T10:19:42Z ERROR checkout handler could not initialize request_id=py-114
+Traceback (most recent call last):
+  File "/srv/checkout/app.py", line 83, in charge
+    client = build_payment_client()
+  File "/srv/checkout/payments.py", line 28, in build_payment_client
+    return Client(os.environ["PAYMENT_API_KEY"])
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'PAYMENT_API_KEY'
+2026-12-02T10:19:50Z INFO rollback restored deployment secret mapping; checkout HTTP 200
+2026-12-02T10:19:51Z INFO payment client initialized

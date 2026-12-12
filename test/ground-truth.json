@@ -1,0 +1,66 @@
+{
+  "nginx-upstream": {
+    "name": "Nginx upstream mismatch",
+    "planted": "Nginx targeted port 8081 after a reload while the backend listened on 8080.",
+    "terms": [
+      [
+        "nginx",
+        "upstream"
+      ],
+      [
+        "port",
+        "8081"
+      ],
+      [
+        "mismatch",
+        "wrong",
+        "incorrect",
+        "instead of",
+        "misconfigur"
+      ]
+    ],
+    "evidence": [
+      "8080",
+      "8081",
+      "Connection refused"
+    ]
+  },
+  "python-config": {
+    "name": "Python configuration failure",
+    "planted": "Revision v49 omitted the required PAYMENT_API_KEY environment variable.",
+    "terms": [
+      [
+        "missing",
+        "omitted",
+        "absent"
+      ],
+      [
+        "environment",
+        "payment_api_key"
+      ]
+    ],
+    "evidence": [
+      "PAYMENT_API_KEY",
+      "KeyError"
+    ]
+  },
+  "db-lock": {
+    "name": "Database lock and timeout",
+    "planted": "The reconciliation job left backend 7319 idle in a transaction, blocking inventory updates until they timed out.",
+    "terms": [
+      [
+        "lock",
+        "blocking"
+      ],
+      [
+        "transaction",
+        "7319"
+      ]
+    ],
+    "evidence": [
+      "7319",
+      "idle in transaction",
+      "sqlstate=57014"
+    ]
+  }
+}
